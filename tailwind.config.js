@@ -1,0 +1,1 @@
+module.exports = { content: ['./app/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { primary: '#ef4444', secondary: '#f87171', dark: '#1f2937' } } }, plugins: [] }
